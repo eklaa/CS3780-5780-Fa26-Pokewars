@@ -964,6 +964,8 @@ def main():
         mapping
     ).detach()
 
+    matrix = matrix.detach().clone()
+
     matrix.requires_grad_(False)
 
     optimizer = torch.optim.AdamW(
